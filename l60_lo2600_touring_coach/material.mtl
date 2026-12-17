@@ -1,0 +1,19 @@
+$SUBMATERIAL mb_l60_lo2600_touring_coach
+$TEXTURE_MTL 0 l60_lo2600_touring_coach_paint_16282a1447.dds
+$TEXTURE 1 blankspecular.dds
+$TEXTURE 2 blankbump.dds
+$DIFFUSECOLOR 0.95 0.95 0.95 1.0
+$SPECULARCOLOR 0.25 0.25 0.25 1.0
+$AMBIENTCOLOR 0.8 0.8 0.8 1.0
+$SPECULARPOWER 8.0
+
+$SUBMATERIAL mb_l60_lo2600_touring_coach_finish
+$TEXTURE_MTL 0 ../textures/finish28.dds
+$TEXTURE 1 blankspecular.dds
+$TEXTURE 2 blankbump.dds
+$DIFFUSECOLOR 0.89 0.89 0.89 1.0
+$SPECULARCOLOR 0.32 0.32 0.32 1.0
+$AMBIENTCOLOR 0.76 0.76 0.76 1.0
+$SPECULARPOWER 29.0
+
+$END
