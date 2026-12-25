@@ -1,0 +1,231 @@
+{
+  "pack": "L60-2600",
+  "id": "900002600",
+  "repo": "Mercedes-Benz-L60-2600",
+  "vehicles": {
+    "l60_lo2600_flatbed": {
+      "name": "Mercedes-Benz Lo 2600 (L 60) - Flatbed",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz Lo 2600 (L 60) - Flatbed\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 65",
+        "$MOVEMENT_POWER_KW 48",
+        "$MOVEMENT_EMPTY_WEIGHT 2.300",
+        "$AVAILABLE 1935 1936",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 2.6",
+        "$CARGOVEHICLE_VISUALIZATION",
+        "min -0.9140 1.0469 0.7720",
+        "max 0.9140 1.0469 -3.3460"
+      ],
+      "count": 1,
+      "speed": 65.0,
+      "siren": false,
+      "paint": [
+        4
+      ]
+    },
+    "l60_lo2600_touring_coach": {
+      "name": "Mercedes-Benz Lo 2600 (L 60) - Touring Coach",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz Lo 2600 (L 60) - Touring Coach\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 68",
+        "$MOVEMENT_POWER_KW 48",
+        "$MOVEMENT_EMPTY_WEIGHT 4.150",
+        "$AVAILABLE 1935 1936",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 25"
+      ],
+      "count": 1,
+      "speed": 68.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "l60_lo2600_express_coach": {
+      "name": "Mercedes-Benz Lo 2600 (L 60) - Express Coach",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz Lo 2600 (L 60) - Express Coach\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 72",
+        "$MOVEMENT_POWER_KW 48",
+        "$MOVEMENT_EMPTY_WEIGHT 4.100",
+        "$AVAILABLE 1936 1936",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 25"
+      ],
+      "count": 1,
+      "speed": 72.0,
+      "siren": false,
+      "paint": [
+        9
+      ]
+    },
+    "l60_l2600_flatbed_1937": {
+      "name": "Mercedes-Benz L 2600 (L 60) - Flatbed [1937-1937]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz L 2600 (L 60) - Flatbed [1937-1937]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 68",
+        "$MOVEMENT_POWER_KW 51",
+        "$MOVEMENT_EMPTY_WEIGHT 2.390",
+        "$AVAILABLE 1937 1937",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 2.6",
+        "$CARGOVEHICLE_VISUALIZATION",
+        "min -0.9140 1.0469 0.6695",
+        "max 0.9140 1.0469 -3.2435"
+      ],
+      "count": 1,
+      "speed": 68.0,
+      "siren": false,
+      "paint": [
+        4
+      ]
+    },
+    "l60_l2600_flatbed_1938": {
+      "name": "Mercedes-Benz L 2600 (L 60) - Flatbed [1938-1940]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz L 2600 (L 60) - Flatbed [1938-1940]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 68",
+        "$MOVEMENT_POWER_KW 51",
+        "$MOVEMENT_EMPTY_WEIGHT 2.390",
+        "$AVAILABLE 1938 1940",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 2.6",
+        "$CARGOVEHICLE_VISUALIZATION",
+        "min -0.9140 1.0469 0.5905",
+        "max 0.9140 1.0469 -3.2435"
+      ],
+      "count": 1,
+      "speed": 68.0,
+      "siren": false,
+      "paint": [
+        4
+      ]
+    },
+    "l60_o2600_open_coach": {
+      "name": "Mercedes-Benz O 2600 (L 60) - All-weather Touring Coach",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz O 2600 (L 60) - All-weather Touring Coach\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 72",
+        "$MOVEMENT_POWER_KW 51",
+        "$MOVEMENT_EMPTY_WEIGHT 4.150",
+        "$AVAILABLE 1937 1940",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 25"
+      ],
+      "count": 1,
+      "speed": 72.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "l60_o2600_touring_coach_1937": {
+      "name": "Mercedes-Benz O 2600 (L 60) - Touring Coach [1937-1940]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz O 2600 (L 60) - Touring Coach [1937-1940]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 72",
+        "$MOVEMENT_POWER_KW 51",
+        "$MOVEMENT_EMPTY_WEIGHT 4.150",
+        "$AVAILABLE 1937 1940",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 25"
+      ],
+      "count": 1,
+      "speed": 72.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "l60_o2600_city_bus": {
+      "name": "Mercedes-Benz O 2600 (L 60) - City Bus",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz O 2600 (L 60) - City Bus\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 68",
+        "$MOVEMENT_POWER_KW 51",
+        "$MOVEMENT_EMPTY_WEIGHT 4.250",
+        "$AVAILABLE 1939 1940",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 28"
+      ],
+      "count": 1,
+      "speed": 68.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "l60_o2600_touring_coach_1939": {
+      "name": "Mercedes-Benz O 2600 (L 60) - Touring Coach [1939-1940]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz O 2600 (L 60) - Touring Coach [1939-1940]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 72",
+        "$MOVEMENT_POWER_KW 51",
+        "$MOVEMENT_EMPTY_WEIGHT 4.250",
+        "$AVAILABLE 1939 1940",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 28"
+      ],
+      "count": 1,
+      "speed": 72.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    }
+  },
+  "tags": [
+    "0",
+    "3"
+  ],
+  "title": "Mercedes-Benz L 60 · 2600",
+  "note": "Pre-war bonneted chassis with separate mudguards, upright radiators and running boards. The open coach omits the solid roof above the passenger compartment.",
+  "gears": 4,
+  "rpm": 20
+}
