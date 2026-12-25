@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz L 60 · 2600](previewimage.png)
 
+## History
+
+The **Lo 2600** appeared in 1935 as part of the Mercedes-Benz L 60 family. It gave operators in the 2.6-tonne payload class a choice between two four-cylinder engines, the M 66 petrol unit and the OM 65 diesel. The latter belonged to the generation of comparatively compact diesels that brought compression ignition into everyday delivery work.
+
+During the second half of the 1930s the model designations began to reflect what the chassis would carry. The L 2600 served freight operators, while the O 2600 took passenger bodies. One surviving period photograph shows a 1939 O 2600 with coachwork by Drögmöller of Heilbronn.
+
+The passenger versions show just how much the bodybuilder determined the character of a bus. A city service needed convenient access at frequent stops. A touring operator could devote the same space to forward-facing seats, generous windows and an opening roof for summer excursions.
+
 ## Installation
 
 1. [Download 900002600.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-L60-2600/raw/refs/heads/main/production/900002600.zip).
