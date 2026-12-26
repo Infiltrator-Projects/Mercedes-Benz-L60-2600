@@ -1,0 +1,45 @@
+{
+  "kind": "truck",
+  "map": {
+    "l60_lo2600_flatbed": "l2600",
+    "l60_lo2600_touring_coach": "l2600",
+    "l60_lo2600_express_coach": "l2600",
+    "l60_l2600_flatbed_1937": "l2600",
+    "l60_l2600_flatbed_1938": "l2600",
+    "l60_o2600_open_coach": "l2600",
+    "l60_o2600_touring_coach_1937": "l2600",
+    "l60_o2600_city_bus": "l2600",
+    "l60_o2600_touring_coach_1939": "l2600"
+  },
+  "profiles": {
+    "l2600": {
+      "side": [
+        108,
+        86,
+        15,
+        86,
+        24,
+        66,
+        61,
+        62,
+        65,
+        46,
+        69,
+        43,
+        97,
+        43,
+        104,
+        46,
+        106,
+        59,
+        223,
+        60,
+        226,
+        81
+      ],
+      "references": [
+        "https://www.7-forum.com/bilder/news/2019/mercedes-benz_museum/IMG_9372-b_jpg.html"
+      ]
+    }
+  }
+}

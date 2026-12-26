@@ -14,8 +14,8 @@ The passenger versions show just how much the bodybuilder determined the charact
 
 ## Installation
 
-1. [Download 900002600.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-L60-2600/raw/refs/heads/main/production/900002600.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900002600.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-L60-2600/raw/refs/heads/main/production/900002600.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900002600/workshopconfig.ini`.
 
 ## Vehicles
